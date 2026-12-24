@@ -1,5 +1,5 @@
-const CACHE = 'clay-studio-4cf7180ed3c5';
-const FILES = ["./","assets/__vite-browser-external-DUp6P82D.js","assets/geometry.worker-BIGUOw05.js","assets/index-BQkzzbiI.js","assets/index-CBM58oBK.css","assets/manifold-BjgfFrW-.wasm","clay-test-pack.zip","icon-192.png","icon-512.png","manifest.webmanifest"];
+const CACHE = 'clay-studio-f31e6a067a83';
+const FILES = ["./","assets/__vite-browser-external-D_Wt3dgi.js","assets/geometry.worker-C9WZuw3K.js","assets/index-CBM58oBK.css","assets/index-zIHje1sC.js","assets/manifold-BjgfFrW-.wasm","clay-test-pack.zip","icon-192.png","icon-512.png","manifest.webmanifest"];
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(FILES.map((f) => new Request(f, { cache: 'reload' })))));
 });
