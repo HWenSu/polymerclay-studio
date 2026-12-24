@@ -1,0 +1,15 @@
+{
+  "name": "軟陶 3D 模具設計工作台",
+  "short_name": "軟陶模具",
+  "description": "在瀏覽器裡設計軟陶切模、耳環、印章與容器模具，並下載 3D 列印檔。",
+  "lang": "zh-Hant",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#14171a",
+  "theme_color": "#1c2024",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
