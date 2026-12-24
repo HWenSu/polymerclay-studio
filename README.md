@@ -8,4 +8,6 @@
 - 設計只存在你自己的瀏覽器裡，不會上傳。請用「作品庫」的備份功能保存。
 - STL 的單位是 mm，交付列印時請註明比例 100%。
 
+第一次列印可以先下載[試印包](https://hwensu.github.io/polymerclay-studio/clay-test-pack.zip)，比較刀鋒厚度與印章深度。解壓縮後請先看 `guide-and-record.pdf`。
+
 這個儲存庫只放建置後的網頁檔案，請勿直接修改。
