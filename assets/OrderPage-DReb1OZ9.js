@@ -1,0 +1,1 @@
+import{t as e}from"./OrderForm-Bs-ODFIt.js";import{n as t}from"./index-BylrHuAI.js";var n=t();function r({sheet:t}){return n.jsx(`main`,{className:`mx-auto min-h-full max-w-2xl bg-panel p-5 sm:my-6 sm:min-h-0 sm:rounded sm:border sm:border-line sm:p-8`,children:typeof t==`string`?n.jsx(`p`,{role:`alert`,children:t}):n.jsx(e,{sheet:t})})}export{r as OrderPage};
