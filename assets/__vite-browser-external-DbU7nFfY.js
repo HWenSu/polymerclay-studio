@@ -1,0 +1,1 @@
+import{t as e}from"./geometry.worker-BazG9FN3.js";var t=/* @__PURE__ */ e(((e,t)=>{t.exports={}}));export default t();
