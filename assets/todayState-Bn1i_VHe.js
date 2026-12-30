@@ -1,0 +1,1 @@
+import{l as e,o as t}from"./index-B6S7FGpx.js";var n={perDay:8,rest:[0],skipToday:!1,minutes:30,preheat:10,label:``},r={date:``,cut:0,items:[{id:``}]};function i(e){let n=t(`today`,r);return n.date===e?{...n,items:n.items.filter(e=>e.id)}:{date:e,cut:0,items:[]}}var a=t=>e(`today`,t),o=e=>i(e).cut,s=(e,t)=>{let n=i(e);a({...n,cut:n.cut+t})};export{a,i,s as n,o as r,n as t};
