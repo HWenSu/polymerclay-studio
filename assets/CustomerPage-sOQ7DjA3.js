@@ -1,1 +1,0 @@
-import{d as e}from"./index-CrJ6QVLW.js";var t=e(),n=({children:e})=>t.jsx(`main`,{className:`mx-auto min-h-full max-w-2xl bg-panel p-5 sm:my-6 sm:min-h-0 sm:rounded sm:border sm:border-line sm:p-8`,children:e});export{n as CustomerPage};
