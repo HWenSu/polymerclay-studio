@@ -1,0 +1,1 @@
+import{t as e}from"./sturdy.worker-BV6_wiTI.js";var t=/* @__PURE__ */ e(((e,t)=>{t.exports={}}));export default t();
