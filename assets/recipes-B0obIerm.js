@@ -1,0 +1,1 @@
+import{i as e,r as t,t as n}from"./color-DX64gK9y.js";import{o as r}from"./index-DoAdGwC1.js";var i=new Map;function a(a){let{clays:o}=r(`mix`,{clays:n}),s=`${a}${JSON.stringify(o)}`;if(!i.has(s)){let[n]=o.length>0?e(a,o,1):[];i.set(s,n?t(n):``)}return i.get(s)}export{a as t};
