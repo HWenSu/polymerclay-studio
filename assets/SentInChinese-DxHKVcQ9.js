@@ -1,1 +1,0 @@
-import{h as e,u as t}from"./index-C3Ul7BsP.js";import{o as n}from"./ui-BNEGbylc.js";var r=t(),i=()=>e()===`en`?r.jsx(`p`,{className:`${n} mt-1`,children:`傳給賣家的文字會維持中文，方便賣家讀取。`}):null;export{i as t};
